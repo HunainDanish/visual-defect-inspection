@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+*_build/
+*.mp4
+model.npz
+heatmaps/
