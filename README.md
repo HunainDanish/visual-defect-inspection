@@ -1,5 +1,7 @@
 # Visual defect inspection (learn from good parts)
 
+![cover](assets/cover.png)
+
 Set up an industrial visual inspection check that learns from good parts only and flags anything abnormal (broken, missing, contaminated, wrong colour or never-seen defects) on product images, then measures escape rate and false-reject rate the way a production line needs. Use for pharma blisters, packaging, PCBs, bottles, labels, castings or any "find the bad ones" image task, especially when few or no defect examples exist.
 
 An agent skill in the open **SKILL.md** format. It works with Claude Code, Codex CLI, Cursor, Gemini CLI, VS Code Copilot and other agents that load skills.
